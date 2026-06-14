@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmployeeManagementSystem.Repository/EmployeeManagementSystem.Repository.csproj" />
+  <Project Path="EmployeeManagementSystem.Services/EmployeeManagementSystem.Services.csproj" />
+  <Project Path="EmployeeManagementSystem/EmployeeManagementSystem.csproj" />
+</Solution>
